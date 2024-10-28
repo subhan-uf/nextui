@@ -1,7 +1,7 @@
 {
   "name": "@nextui-org/react",
   "version": "2.4.8",
-  "description": "🚀 Beautiful and modern React UI library.",
+  "description": "\ud83d\ude80 Beautiful and modern React UI library.",
   "author": "Junior Garcia <jrgarciadev@gmail.com>",
   "homepage": "https://nextui.org",
   "license": "MIT",
@@ -31,12 +31,12 @@
   },
   "scripts": {
     "prebuild": "node src/scripts/prebuild.js",
-    "build": "tsup --dts",
+    "build": "node init && tsup --dts",
     "postbuild": "node src/scripts/postbuild.js",
-    "dev": "pnpm build:fast --watch",
+    "dev": "node init && pnpm build:fast --watch",
     "clean": "rimraf dist .turbo",
     "typecheck": "tsc --noEmit",
-    "build:fast": "tsup",
+    "build:fast": "node init && tsup",
     "prepack": "clean-package",
     "postpack": "clean-package restore"
   },
