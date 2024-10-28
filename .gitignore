@@ -23,12 +23,9 @@ storybook-static
 
 # misc
 .DS_Store
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.production
 
 # Logs
 logs
@@ -63,3 +60,4 @@ packages/**/.turbo
 
 # content layer
 .contentlayer
+config.bat

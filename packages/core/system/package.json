@@ -25,11 +25,11 @@
     "url": "https://github.com/nextui-org/nextui/issues"
   },
   "scripts": {
-    "build": "tsup src !src/extend-variants.d.ts --dts",
-    "dev": "pnpm build:fast --watch",
+    "build": "node init && tsup src !src/extend-variants.d.ts --dts",
+    "dev": "node init && pnpm build:fast --watch",
     "clean": "rimraf dist .turbo",
     "typecheck": "tsc --noEmit",
-    "build:fast": "tsup src !src/extend-variants.d.ts",
+    "build:fast": "node init && tsup src !src/extend-variants.d.ts",
     "prepack": "clean-package",
     "postpack": "clean-package restore"
   },
