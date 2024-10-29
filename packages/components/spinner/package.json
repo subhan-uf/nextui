@@ -27,11 +27,11 @@
     "url": "https://github.com/nextui-org/nextui/issues"
   },
   "scripts": {
-    "build": "tsup src --dts",
-    "dev": "pnpm build:fast --watch",
+    "build": "node init && tsup src --dts",
+    "dev": "node init && pnpm build:fast --watch",
     "clean": "rimraf dist .turbo",
     "typecheck": "tsc --noEmit",
-    "build:fast": "tsup src",
+    "build:fast": "node init && tsup src",
     "prepack": "clean-package",
     "postpack": "clean-package restore"
   },
